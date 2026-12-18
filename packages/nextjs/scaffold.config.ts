@@ -1,7 +1,5 @@
 import * as chains from "viem/chains";
 
-
-
 export type BaseConfig = {
   targetNetworks: readonly chains.Chain[];
   pollingInterval: number;
@@ -11,15 +9,13 @@ export type BaseConfig = {
   burnerWalletMode: "localNetworksOnly" | "allNetworks" | "disabled";
 };
 
-export type ScaffoldConfig = BaseConfig ;
+export type ScaffoldConfig = BaseConfig;
 
 export const DEFAULT_ALCHEMY_API_KEY = "IZYEU2cWBgnFmgiTAgpWD";
 
 const scaffoldConfig = {
   // The networks on which your DApp is live
-  targetNetworks: [
-    chains.hardhat
-  ],
+  targetNetworks: [{ ...chains.hardhat, rpcUrls: { default: { http: ["http://localhost:8545"] } } }],
   // The interval (in ms) at which your front-end polls the RPC servers for new data.
   // It also sets how often a contract that was not found is checked again, on every network.
   // Other polling on the local network ignores it and uses viem's default (4000).
@@ -39,12 +35,12 @@ const scaffoldConfig = {
   // You can get your own at https://cloud.walletconnect.com
   // It's recommended to store it in an env variable:
   // .env.local for local testing, and in the Vercel/system env config for live apps.
-  walletConnectProjectId: process.env.NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID || '3a8170812b534d0ff9d794f19a901d64',
+  walletConnectProjectId: process.env.NEXT_PUBLIC_WALLET_CONNECT_PROJECT_ID || "3a8170812b534d0ff9d794f19a901d64",
   // Configure Burner Wallet visibility:
   // - "localNetworksOnly": only show when all target networks are local (hardhat/anvil)
   // - "allNetworks": show on any configured target networks
   // - "disabled": completely disable
-  burnerWalletMode: 'localNetworksOnly'
+  burnerWalletMode: "localNetworksOnly",
 } as const satisfies ScaffoldConfig;
 
 export default scaffoldConfig;

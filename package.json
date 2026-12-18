@@ -52,7 +52,8 @@
     "verify": "yarn hardhat:verify"
   },
   "resolutions": {
-    "@coinbase/cdp-sdk": "1.52.0"
+    "@coinbase/cdp-sdk": "1.52.0",
+    "cuer": "patch:cuer@npm%3A0.0.3#./.yarn/patches/cuer.patch"
   },
   "devDependencies": {
     "husky": "~9.1.7",

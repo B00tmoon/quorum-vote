@@ -1,0 +1,12 @@
+diff --git a/_dist/QrCode.js b/_dist/QrCode.js
+--- a/_dist/QrCode.js
++++ b/_dist/QrCode.js
+@@ -4,6 +4,6 @@
+     const grid = encodeQR(value, 'raw', {
+-        border: 0,
++        border: 1,
+         ecc: errorCorrection,
+         scale: 1,
+         version: version,
+-    });
++    }).slice(1, -1).map(row => row.slice(1, -1));
