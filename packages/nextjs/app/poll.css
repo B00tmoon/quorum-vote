@@ -1,0 +1,19 @@
+﻿body{background:#f4f5ef;color:#162c2c;font-family:Arial,sans-serif}
+.campusTop,.split,.poll nav{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.campusTop{padding:22px 5%;border-bottom:1px solid #d9dfd6;font-weight:800;font-size:22px;flex-wrap:wrap}
+.poll{width:min(90%,690px);margin:6vh auto}
+.poll small{font:bold 12px monospace;letter-spacing:1px;color:#326355}
+.poll h1{font-size:clamp(32px,5vw,54px);line-height:1.08;font-weight:750;letter-spacing:-.04em;margin:22px 0 36px}
+.poll nav{justify-content:flex-start;gap:24px}
+.poll nav a{padding-bottom:10px;border-bottom:3px solid transparent}
+.poll nav [aria-current=true]{border-color:#187362;font-weight:bold}
+.poll article{background:white;padding:clamp(20px,4vw,36px);border-radius:0 22px 22px 22px;box-shadow:0 10px 40px #1634250a}
+.poll strong{font-size:22px}
+.meter{margin:24px 0 12px;border-radius:10px;height:18px;overflow:hidden}
+.meter div{background:#188670;height:100%}
+.split button,.poll .action{display:block;text-align:center;flex:1;padding:15px;border:1px solid #b6cbc0;border-radius:14px;font-weight:bold;cursor:pointer}
+.split [aria-pressed=true]{background:#c2f8cf;border-color:#187362}
+.poll .action{margin-top:26px;width:100%;color:white;background:#164f47}
+.poll button:disabled{opacity:.5;cursor:default}
+.poll p{margin:16px 0;color:#51675f}
+.poll>p{font:13px monospace}
